@@ -1,0 +1,348 @@
+/* ===== COLOURS (CSS variables) =====
+   Dark charcoal + one bright orange accent: energy and strength */
+:root {
+    --dark: #1c1d1f;
+    --darker: #141517;
+    --orange: #ff5a1f;
+    --light: #f5f5f5;
+    --grey: #a7a9ae;
+}
+
+/* ===== BASIC ELEMENTS ===== */
+* {
+    box-sizing: border-box;   /* padding is included in width (box model) */
+}
+
+html {
+    scroll-behavior: smooth;  /* nav links glide to each section */
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: var(--light);
+    color: #333333;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Oswald', Impact, sans-serif;
+    text-transform: uppercase;
+    line-height: 1.1;
+}
+
+h2 {
+    font-size: 2.4rem;
+    margin-top: 0;
+}
+
+a {
+    color: var(--orange);
+}
+
+section {
+    padding: 70px 0;
+}
+
+/* Keeps content centred and not too wide */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Dark sections */
+.dark {
+    background-color: var(--dark);
+    color: var(--light);
+}
+
+.section-intro {
+    color: var(--grey);
+    margin-bottom: 30px;
+}
+
+/* ===== BUTTONS (call to action) ===== */
+.btn {
+    display: inline-block;
+    background-color: var(--orange);
+    color: white;
+    padding: 12px 24px;
+    border: 2px solid var(--orange);
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* Pseudo-class: style when the mouse is over the button */
+.btn:hover {
+    background-color: transparent;
+    color: var(--orange);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: white;
+    border-color: white;
+}
+
+.btn-small {
+    padding: 8px 18px;
+}
+
+/* ===== HEADER / NAV ===== */
+#header {
+    background-color: var(--darker);
+    position: sticky;      /* stays at the top while scrolling */
+    top: 0;
+    z-index: 10;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+.brand {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.5rem;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.brand span {
+    color: var(--orange);
+}
+
+#nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+#nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+#nav-links a:hover {
+    color: var(--orange);
+}
+
+#nav-links .btn:hover {
+    color: var(--orange);
+}
+
+#menu-btn {
+    display: none;          /* hidden on desktop */
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* ===== HERO ===== */
+.hero {
+    background: linear-gradient(135deg, var(--darker), #3a1a10);
+    color: white;
+    padding: 110px 0 80px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    margin: 10px 0 20px;
+}
+
+.tag {
+    color: var(--orange);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+}
+
+.hero-text {
+    max-width: 550px;
+    color: #dddddd;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin: 30px 0 50px;
+}
+
+.stats {
+    display: flex;
+    gap: 40px;
+}
+
+.stat strong {
+    display: block;
+    font-family: 'Oswald', sans-serif;
+    font-size: 2rem;
+    color: var(--orange);
+}
+
+.stat span {
+    color: var(--grey);
+    font-size: 0.9rem;
+}
+
+/* ===== TWO COLUMN LAYOUT (About + Contact) ===== */
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.check-list {
+    list-style: none;
+    padding: 0;
+}
+
+.check-list li {
+    background-color: white;
+    padding: 14px 18px;
+    margin-bottom: 10px;
+    border-left: 4px solid var(--orange);
+    border-radius: 6px;
+}
+
+/* Pseudo-element: adds a tick before each list item */
+.check-list li::before {
+    content: "\2713  ";
+    color: var(--orange);
+    font-weight: 600;
+}
+
+/* ===== SERVICE CARDS (CSS Grid) ===== */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #2a2c30;
+    padding: 25px;
+    border-radius: 10px;
+    border-top: 4px solid var(--orange);
+}
+
+.card h3 {
+    color: var(--orange);
+    margin-top: 0;
+}
+
+/* ===== TIMINGS TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #dddddd;
+}
+
+th {
+    background-color: var(--dark);
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+#open-status {
+    font-weight: 600;
+    color: var(--dark);
+}
+
+/* ===== FORM ===== */
+form {
+    background-color: #2a2c30;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: none;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: var(--darker);
+    color: var(--grey);
+    text-align: center;
+    padding: 20px;
+}
+
+/* ===== RESPONSIVE: TABLETS (900px and below) ===== */
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ===== RESPONSIVE: PHONES (700px and below) ===== */
+@media (max-width: 700px) {
+    #menu-btn {
+        display: block;     /* show the menu button */
+    }
+
+    #nav-links {
+        display: none;      /* hide links until the button is tapped */
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background-color: var(--darker);
+        padding: 20px;
+    }
+
+    /* JavaScript adds the class "open" to show the menu */
+    #nav-links.open {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 2.6rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .stats {
+        gap: 25px;
+    }
+
+    .two-col, .cards {
+        grid-template-columns: 1fr;   /* everything stacks in one column */
+    }
+}

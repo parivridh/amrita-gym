@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amrita International Multi Gym | Choodasandra, Bengaluru</title>
+    <meta name="description" content="Women-owned gym in Choodasandra, Bengaluru. Certified trainers, strength, cardio, CrossFit, Zumba and body transformations.">
+
+    <!-- Google Fonts: Oswald for headings, Poppins for body text -->
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER + NAVIGATION ===== -->
+    <header id="header">
+        <div class="container nav-bar">
+            <a href="#home" class="brand">Amrita <span>Multi Gym</span></a>
+
+            <!-- Button only shows on mobile (see media query in style.css) -->
+            <button id="menu-btn" aria-label="Open menu">&#9776;</button>
+
+            <nav id="nav-links">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#timings">Timings</a>
+                <a href="#contact" class="btn btn-small">Book a Session</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== HOME / HERO ===== -->
+        <section id="home" class="hero">
+            <div class="container">
+                <p class="tag">Choodasandra &middot; Kasavanahalli, Bengaluru</p>
+                <h1>Train for the body <br>you want.</h1>
+                <p class="hero-text">
+                    A women-owned gym where certified personal trainers help you build
+                    real strength, lose weight or gain muscle, in a clean space open to everyone.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn">Book a Trial Session</a>
+                    <a href="#services" class="btn btn-outline">See Programs</a>
+                </div>
+
+                <!-- Quick facts row (flexbox) -->
+                <div class="stats">
+                    <div class="stat"><strong>4.9&#9733;</strong><span>Google rating</span></div>
+                    <div class="stat"><strong>100+</strong><span>Reviews</span></div>
+                    <div class="stat"><strong>5:30 AM</strong><span>Opens daily</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT ===== -->
+        <section id="about">
+            <div class="container two-col">
+                <div>
+                    <h2>About Us</h2>
+                    <p>
+                        Amrita International Multi Gym is a neighbourhood fitness centre in
+                        Choodasandra. We are women-owned and proudly open to all, including
+                        the LGBTQ+ community.
+                    </p>
+                    <p>
+                        Every member gets guidance from a certified trainer, a diet plan and a
+                        workout plan made for their own goal.
+                    </p>
+                </div>
+
+                <!-- Unordered list of reasons to join -->
+                <ul class="check-list">
+                    <li>Certified personal trainers</li>
+                    <li>Premium cardio and strength equipment</li>
+                    <li>Showers, lockers and clean restrooms</li>
+                    <li>Free parking</li>
+                    <li>Single sessions through FITPASS</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== SERVICES ===== -->
+        <section id="services" class="dark">
+            <div class="container">
+                <h2>Our Programs</h2>
+                <p class="section-intro">Four ways to train under one roof.</p>
+
+                <!-- Cards laid out with CSS Grid -->
+                <div class="cards">
+                    <article class="card">
+                        <h3>Core Workouts</h3>
+                        <p>Cardio, weight training and strength work. The base of every plan.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Group Classes</h3>
+                        <p>Zumba, aerobics and CrossFit. Train with energy and company.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Body Transformation</h3>
+                        <p>Weight loss or weight gain with a diet plan from your trainer.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Athletic Training</h3>
+                        <p>Bodybuilding, powerlifting and weightlifting for serious lifters.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TIMINGS (HTML table) ===== -->
+        <section id="timings">
+            <div class="container">
+                <h2>Timings</h2>
+                <p id="open-status" class="section-intro"></p>
+                <table>
+                    <tr>
+                        <th>Day</th>
+                        <th>Morning</th>
+                        <th>Evening</th>
+                    </tr>
+                    <tr>
+                        <td>Monday to Friday</td>
+                        <td>5:30 AM - 12:00 PM</td>
+                        <td>4:00 PM - 10:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td colspan="2">5:30 AM - 10:00 PM (no break)</td>
+                    </tr>
+                    <tr>
+                        <td>Sunday</td>
+                        <td>6:00 AM - 10:00 AM</td>
+                        <td>Closed</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT + BOOKING FORM ===== -->
+        <section id="contact" class="dark">
+            <div class="container two-col">
+                <div>
+                    <h2>Book Your First Session</h2>
+                    <p>Fill the form and it opens WhatsApp with your message ready to send. A trainer will confirm your slot.</p>
+                    <p><strong>Phone:</strong> <a href="tel:+919207931453">+91 92079 31453</a></p>
+                    <p><strong>Address:</strong> Choodasandra, Halanayakanahalli, Bengaluru, Karnataka 560035</p>
+                    <p><a href="https://www.google.com/maps/search/?api=1&query=Amrita+International+Multi+Gym+Choodasandra+Bengaluru" target="_blank">Open in Google Maps &rarr;</a></p>
+                </div>
+
+                <form id="booking-form">
+                    <label for="name">Your name</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="goal">Your goal</label>
+                    <select id="goal" name="goal">
+                        <option>Weight loss</option>
+                        <option>Weight gain</option>
+                        <option>Strength training</option>
+                        <option>Group classes</option>
+                    </select>
+
+                    <label for="time">Preferred time</label>
+                    <select id="time" name="time">
+                        <option>Morning</option>
+                        <option>Evening</option>
+                    </select>
+
+                    <button type="submit" class="btn">Send on WhatsApp</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>&copy; 2026 Amrita International Multi Gym, Bengaluru</p>
+    </footer>
+
+    <!-- JavaScript file, loaded at the end so the HTML is ready first -->
+    <script src="script.js"></script>
+</body>
+</html>
